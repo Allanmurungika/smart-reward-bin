@@ -1,0 +1,60 @@
+############################
+# Global / Editor
+############################
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.tmp
+*.swp
+
+############################
+# Node / Frontend
+############################
+node_modules/
+client/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+dist/
+build/
+*.tsbuildinfo
+
+############################
+# Python / Backend
+############################
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+server/.venv/
+server/env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+############################
+# Environment / Secrets
+############################
+.env
+.env.*
+server/.env
+client/.env
+
+############################
+# OS / Misc
+############################
+*.bak
+*.orig
+*.rej
+
